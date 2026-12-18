@@ -9,9 +9,20 @@ To write a Python program to convert the number **16** into its **binary represe
 3. Print the result.
 
 ## 🧾 Program
+Name: Sujan S
 
-Add Code Here
+Reg No: 26018145
+
+```python
+a = 16
+print("Binary representation of", a, "is:", bin(a))
+```
 
 ## Output
 
+```text
+Binary representation of 16 is: 0b10000
+```
+
 ## Result
+The program converts `16` to its binary representation `0b10000` using `bin()`.
